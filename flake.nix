@@ -7,23 +7,23 @@
   };
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable-small";
+    nixpkgs.url = "github:meta-introspector/nixpkgs?ref=feature/CRQ-016-nixify";
 
-    flake-parts.url = "github:hercules-ci/flake-parts";
+    flake-parts.url = "github:meta-introspector/flake-parts?ref=feature/CRQ-016-nixify";
 
     emacs-overlay = {
-      url = "github:nix-community/emacs-overlay";
+      url = "github:meta-introspector/emacs-overlay?ref=feature/CRQ-016-nixify";
       inputs = {
         nixpkgs.follows = "nixpkgs";
         nixpkgs-stable.follows = "nixpkgs";
       };
     };
 
-    twist.url = "github:emacs-twist/twist.nix";
-    org-babel.url = "github:emacs-twist/org-babel";
+    twist.url = "github:meta-introspector/twist.nix?ref=feature/CRQ-016-nixify";
+    org-babel.url = "github:meta-introspector/org-babel?ref=feature/CRQ-016-nixify";
 
     melpa = {
-      url = "github:melpa/melpa";
+      url = "github:meta-introspector/melpa?ref=feature/CRQ-016-nixify";
       flake = false;
     };
   };
